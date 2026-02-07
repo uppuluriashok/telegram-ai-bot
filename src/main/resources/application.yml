@@ -1,0 +1,31 @@
+server:
+  port: 8083
+
+telegram:
+   bot:
+     token: 8509584639:AAGZWsJK_xbohvsYHRt6tou01j0umLxoXTI
+     username: askshop_ai_bot
+
+ai:
+  service:
+    url: https://firstai-service-render-code.onrender.com/ai/chat/telegram
+
+spring:
+  datasource:
+    url: jdbc:postgresql://dpg-d5dc50je5dus7399p6mg-a.singapore-postgres.render.com:5432/ai_chat_db_nsgh
+    username: ai_chat_db_nsgh_user
+    password: v6SzCP9OBg2l7ZjaGU2KFhh3LqE0hJuQ
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+groq:
+  api:
+    key:
+
